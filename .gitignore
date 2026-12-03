@@ -1,0 +1,17 @@
+# Python & PyInstaller build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.spec
+*.exe
+*.manifest
+
+# Local runtime / user config
+moonikent_sync.json
+*.csv
+*.log
+.venv/
+venv/
+.env
